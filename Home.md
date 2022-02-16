@@ -5,4 +5,4 @@ Welcome to the Netplex wiki!
 - [Database Schema](https://github.com/hwkcode/Netplex/wiki/Database-Schema)
 - [Sample State](https://github.com/hwkcode/Netplex/wiki/Sample-State)
 - [Frontend Routes and Components](https://github.com/hwkcode/Netplex/wiki/Frontend-Routes-and-Components)
-- Backend Routes
+- [Backend Routes](https://github.com/hwkcode/Netplex/wiki/Backend-Routes)
