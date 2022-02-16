@@ -6,7 +6,7 @@ Netplex is a clone of Netflix, a streaming service that offers a wide variety of
 
 ## **2. Splash/Authentication (2 days)**
 - Users can sign up, sign in, log out
-    - Demo login to allow prospective user to experiment with website
+    - Demo login to allow prospective users to experiment with website
 - Users can set up and manage different profiles once logged in
 
 ## **3. Display videos (4 days)**
