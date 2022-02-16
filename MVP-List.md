@@ -10,10 +10,10 @@ Netplex is a clone of Netflix, a streaming service that offers a wide variety of
 - Users can set up and manage different profiles once logged in
 
 ## **3. Display videos (4 days)**
-- Users will be shown an index of all videos that are broken out into rows and scrollable
+- Users will be shown an index of all videos that are broken out into rows by category
 - Users will be redirected to new page with full-screen render of video upon clicking video thumbnail 
 - Hovering over a video will expand the thumbnail, autoplay trailer, and show additional information (Ex: rating, keywords, number of seasons)
-- Users can pause/resume, fast forward/rewind, adjust volume/playback speed, full screen
+- Users can pause/resume, fast forward/rewind, adjust volume/playback speed, and full screen videos
 
 ## **4. Genres (2 days)**
 - Videos will be organized by genre on main page
@@ -33,7 +33,6 @@ Netplex is a clone of Netflix, a streaming service that offers a wide variety of
 ## **Bonus**
 - Users can resume video where they left off
 - Users can click "I like this" and "Not for me" 
-- Videos will have an episodes modal popup option to click to desired season/episode
-
+- Videos will have an episodes modal popup option that displays full list of episodes
 
         
