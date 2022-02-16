@@ -1,7 +1,7 @@
 Welcome to the Netplex wiki!
 
 # Netplex Design Documents
-- MVP List
+- [MVP List](https://github.com/hwkcode/Netplex/wiki/MVP-List)
 - Database Schema
 - Sample State
 - Frontend Routes and Components
