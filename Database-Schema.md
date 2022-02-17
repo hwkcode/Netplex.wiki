@@ -23,6 +23,8 @@
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
+`user_id` references users
+
 ## `videos`
 
 | **column name** | **data type** | **details**                   |
@@ -38,6 +40,8 @@
 | `created_at`    | datetime      | not null                      |
 | `updated_at`    | datetime      | not null                      |
 
+`genre_id` references genres
+
 ## `genres`
 
 | **column name** | **data type** | **details**               |
@@ -46,3 +50,17 @@
 | `name`          | string        | not null, indexed, unique |
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
+
+## `my_lists`
+
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `video_id`      | integer       | not null, indexed, foreign key |
+| `user_id`       | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
+`video_id` references videos
+`user_id` references users
+index on `user_id`
