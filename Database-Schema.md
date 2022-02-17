@@ -40,7 +40,7 @@
 | `created_at`    | datetime      | not null                      |
 | `updated_at`    | datetime      | not null                      |
 
-`genre_id` references `genres`
+`genre_id` references `genres`<br>
 indexed on `title`
 
 ## `genres`
@@ -64,6 +64,6 @@ indexed on `name`
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-`video_id` references `videos`
-`user_id` references `users`
+`video_id` references `videos`<br>
+`user_id` references `users`<br>
 indexed on `user_id`
