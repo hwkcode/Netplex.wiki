@@ -11,7 +11,7 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-`user` has_many `profiles`
+- `user` has_many `profiles`
 
 ## `profiles`
 
@@ -25,8 +25,8 @@
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
-`user_id` references `users`<br>
-`profiles` belong_to `user`
+- `user_id` references `users`<br>
+- `profiles` belong_to `user`
 
 ## `videos`
 
@@ -43,9 +43,9 @@
 | `created_at`    | datetime      | not null                      |
 | `updated_at`    | datetime      | not null                      |
 
-`genre_id` references `genres`<br>
-`videos` belong_to `genre` <br>
-indexed on `title`
+- `genre_id` references `genres`<br>
+- `videos` belong_to `genre` <br>
+- indexed on `title`
 
 ## `genres`
 
@@ -56,8 +56,8 @@ indexed on `title`
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
-indexed on `name` <br>
-`genre` has_many `videos`
+- indexed on `name` <br>
+- `genre` has_many `videos`
 
 ## `my_lists`
 
@@ -69,6 +69,6 @@ indexed on `name` <br>
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-`video_id` references `videos`<br>
-`user_id` references `users`<br>
-indexed on `user_id`
+- `video_id` references `videos`<br>
+- `user_id` references `users`<br>
+- indexed on `user_id`
