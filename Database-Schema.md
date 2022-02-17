@@ -11,7 +11,6 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-
 ## `profiles`
 
 | **column name**     | **data type** | **details**                    |
@@ -25,7 +24,6 @@
 | `updated_at`        | datetime      | not null                       |
 
 `user_id` references `users`
-
 
 ## `videos`
 
@@ -45,7 +43,6 @@
 `genre_id` references `genres`
 indexed on `title`
 
-
 ## `genres`
 
 | **column name** | **data type** | **details**               |
@@ -56,7 +53,6 @@ indexed on `title`
 | `updated_at`    | datetime      | not null                  |
 
 indexed on `name`
-
 
 ## `my_lists`
 
