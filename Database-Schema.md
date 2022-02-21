@@ -45,6 +45,9 @@
 | `created_at`         | datetime      | not null                       |
 | `updated_at`         | datetime      | not null                       |
 
+- `movies` has_many `actors`, `genres`, `keywords`, `writers`, `directors`  <br>
+- `movies` belong_to `maturity_rating`
+
 ## `tv_shows`
 
 | **column name**      | **data type** | **details**                    |
@@ -62,6 +65,9 @@
 | `created_at`         | datetime      | not null                       |
 | `updated_at`         | datetime      | not null                       |
 
+- `tv_shows` has_many `episodes`, `actors`, `genres`, `creators`, `keywords`  <br>
+- `tv_shows` belong_to `maturity_rating`
+
 ## `episodes`
 
 | **column name** | **data type** | **details**           |
@@ -75,18 +81,21 @@
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
-`title` has default values (ex: Episode 1)
+- `episodes` belong_to `tv_shows` <br>
+- `title` has default values (ex: Episode 1)
 
 ## `genres`
 
-| **column name** | **data type** | **details**               |
-|-----------------|---------------|---------------------------|
-| `id`            | integer       | not null, primary key     |
-| `name`          | string        | not null, indexed, unique |
-| `created_at`    | datetime      | not null                  |
-| `updated_at`    | datetime      | not null                  |
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `name`          | string        | not null, indexed, unique      |
+| `movie_id`      | integer       | not null, indexed, foreign key |
+| `tv_show_id`    | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
 
-- `genre` has_many `videos`
+- `genre` has_many `movies`, `tv_shows`
 
 ## `actors`
 
