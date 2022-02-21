@@ -61,6 +61,7 @@
 | `description`   | text          | not null              |
 | `runtime`       | integer       | not null              |
 | `video_id`      | integer       | not null              |
+| `season`        | integer       | not null              |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
