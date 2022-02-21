@@ -39,7 +39,7 @@
 | `actor_id`           | integer       | not null, indexed, foreign key |
 | `genre_id`           | integer       | not null, indexed, foreign key |
 | `maturity_rating_id` | integer       | not null, indexed, foreign key |
-| `keyword_id`         | integer       | not null, indexed, foreign key |
+| `keyword_id`         | integer       | indexed, foreign key           |
 | `writer_id`          | integer       | indexed, foreign key           |
 | `director_id`        | integer       | indexed, foreign key           |
 | `created_at`         | datetime      | not null                       |
@@ -60,7 +60,7 @@
 | `actor_id`           | integer       | not null, indexed, foreign key |
 | `genre_id`           | integer       | not null, indexed, foreign key |
 | `maturity_rating_id` | integer       | not null, indexed, foreign key |
-| `keyword_id`         | integer       | not null, indexed, foreign key |
+| `keyword_id`         | integer       | indexed, foreign key           |
 | `creator_id`         | integer       | indexed, foreign key           |
 | `created_at`         | datetime      | not null                       |
 | `updated_at`         | datetime      | not null                       |
