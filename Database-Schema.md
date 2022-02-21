@@ -27,7 +27,7 @@
 
 - `profiles` belong_to `user`
 
-## `videos`
+## `movies`
 
 | **column name**      | **data type** | **details**                    |
 |----------------------|---------------|--------------------------------|
@@ -36,21 +36,31 @@
 | `year`               | integer       | not null                       |
 | `description`        | text          | not null                       |
 | `runtime`            | integer       | not null                       |
-| `episode_id`         | integer       | indexed, foreign key           |
 | `actor_id`           | integer       | not null, indexed, foreign key |
 | `genre_id`           | integer       | not null, indexed, foreign key |
 | `maturity_rating_id` | integer       | not null, indexed, foreign key |
 | `keyword_id`         | integer       | not null, indexed, foreign key |
-| `creator_id`         | integer       | indexed, foreign key           |
 | `writer_id`          | integer       | indexed, foreign key           |
 | `director_id`        | integer       | indexed, foreign key           |
 | `created_at`         | datetime      | not null                       |
 | `updated_at`         | datetime      | not null                       |
 
-- `videos` belong_to `genre` <br>
-- `video` has_many `actors`
-- `creators` for TV shows <br>
-- `writers`, `directors` for movies
+## `tv_shows`
+
+| **column name**      | **data type** | **details**                    |
+|----------------------|---------------|--------------------------------|
+| `id`                 | integer       | not null, primary key          |
+| `title`              | string        | not null, indexed, unique      |
+| `year`               | integer       | not null                       |
+| `description`        | text          | not null                       |
+| `season`             | integer       | not null                       |
+| `actor_id`           | integer       | not null, indexed, foreign key |
+| `genre_id`           | integer       | not null, indexed, foreign key |
+| `maturity_rating_id` | integer       | not null, indexed, foreign key |
+| `keyword_id`         | integer       | not null, indexed, foreign key |
+| `creator_id`         | integer       | indexed, foreign key           |
+| `created_at`         | datetime      | not null                       |
+| `updated_at`         | datetime      | not null                       |
 
 ## `episodes`
 
@@ -60,7 +70,7 @@
 | `title`         | string        | not null, indexed     |
 | `description`   | text          | not null              |
 | `runtime`       | integer       | not null              |
-| `video_id`      | integer       | not null              |
+| `tv_show_id`    | integer       | not null              |
 | `season`        | integer       | not null              |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
