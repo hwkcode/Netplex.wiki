@@ -36,6 +36,7 @@
 | `year`               | integer       | not null                       |
 | `description`        | text          | not null                       |
 | `runtime`            | integer       | not null                       |
+| `episode_id`         | integer       | indexed, foreign key           |
 | `actor_id`           | integer       | not null, indexed, foreign key |
 | `genre_id`           | integer       | not null, indexed, foreign key |
 | `maturity_rating_id` | integer       | not null, indexed, foreign key |
