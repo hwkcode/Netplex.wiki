@@ -20,32 +20,50 @@
 | `id`                | integer       | not null, primary key          |
 | `name`              | string        | not null, indexed, unique      |
 | `user_id`           | integer       | not null, indexed, foreign key |
-| `language`          | string        | not null, unique               |
-| `maturity settings` | string        | not null, unique               |
+| `language_id`       | integer       | not null, unique               |
+| `maturity_rating_id`| integer       | not null, unique               |
 | `created_at`        | datetime      | not null                       |
 | `updated_at`        | datetime      | not null                       |
 
-- `user_id` references `users`<br>
 - `profiles` belong_to `user`
 
 ## `videos`
 
-| **column name** | **data type** | **details**                   |
-|-----------------|---------------|-------------------------------|
-| `id`            | integer       | not null, primary key         |
-| `title`         | string        | not null, indexed             |
-| `year`          | integer       | not null                      |
-| `description`   | text          | not null                      |
-| `runtime`       | string        | not null                      |
-| `cast`          | string        | not null                      |
-| `creators`      | string        | not null                      |
-| `genre_id`      | integer       | not null, unique, foreign key |
-| `created_at`    | datetime      | not null                      |
-| `updated_at`    | datetime      | not null                      |
+| **column name**      | **data type** | **details**                    |
+|----------------------|---------------|--------------------------------|
+| `id`                 | integer       | not null, primary key          |
+| `title`              | string        | not null, indexed, unique      |
+| `year`               | integer       | not null                       |
+| `description`        | text          | not null                       |
+| `runtime`            | integer       | not null                       |
+| `actor_id`           | integer       | not null, indexed, foreign key |
+| `genre_id`           | integer       | not null, indexed, foreign key |
+| `maturity_rating_id` | integer       | not null, indexed, foreign key |
+| `keyword_id`         | integer       | not null, indexed, foreign key |
+| `creator_id`         | integer       | indexed, foreign key           |
+| `writer_id`          | integer       | indexed, foreign key           |
+| `director_id`        | integer       | indexed, foreign key           |
+| `created_at`         | datetime      | not null                       |
+| `updated_at`         | datetime      | not null                       |
 
-- `genre_id` references `genres`<br>
 - `videos` belong_to `genre` <br>
-- indexed on `title`
+- `video` has_many `actors`
+- `creators` for TV shows <br>
+- `writers`, `directors` for movies
+
+## `episodes`
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `title`         | string        | not null, indexed     |
+| `description`   | text          | not null              |
+| `runtime`       | integer       | not null              |
+| `video_id`      | integer       | not null              |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
+`title` has default values (ex: Episode 1)
 
 ## `genres`
 
@@ -56,8 +74,71 @@
 | `created_at`    | datetime      | not null                  |
 | `updated_at`    | datetime      | not null                  |
 
-- indexed on `name` <br>
 - `genre` has_many `videos`
+
+## `actors`
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `name`          | string        | not null, indexed     |
+| `video_id`      | integer       | not null, indexed     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
+## `creators`
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `name`          | string        | not null, indexed     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
+## `directors`
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `name`          | string        | not null, indexed     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
+## `writers`
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `name`          | string        | not null, indexed     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
+## `maturity_ratings`
+
+| **column name**   | **data type** | **details**           |
+|-------------------|---------------|-----------------------|
+| `id`              | integer       | not null, primary key |
+| `maturity_rating` | string        | not null, indexed     |
+| `created_at`      | datetime      | not null              |
+| `updated_at`      | datetime      | not null              |
+
+## `languages`
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `language`      | string        | not null, indexed     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
+## `keywords`
+
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `keyword`       | string        | not null, indexed     |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
 
 ## `my_lists`
 
@@ -68,7 +149,3 @@
 | `user_id`       | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
-
-- `video_id` references `videos`<br>
-- `user_id` references `users`<br>
-- indexed on `user_id`
