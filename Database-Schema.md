@@ -103,7 +103,8 @@
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
 | `name`          | string        | not null, indexed     |
-| `video_id`      | integer       | not null, indexed     |
+| `movie_id`      | integer       | not null, indexed     |
+| `tv_show_id`    | integer       | not null, indexed     |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
