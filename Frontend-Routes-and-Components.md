@@ -71,10 +71,10 @@
     - `Footer`
 
 - `/watch/:TvShowId`
-    - `VideoControls`
+    - `videoPlayer`
 
 - `/watch/:MovieId`
-    - `VideoControls`
+    - `videoPlayer`
 
 ## Modals:
 - signup
