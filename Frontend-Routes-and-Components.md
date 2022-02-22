@@ -90,10 +90,10 @@
     - `Footer`
 ##
 - `/watch/:TvShowId`
-    - `videoPlayer`
+    - `VideoPlayer`
 ##
 - `/watch/:MovieId`
-    - `videoPlayer`
+    - `VideoPlayer`
 ##
 - `/NotFound`
     - `ErrorPage`
