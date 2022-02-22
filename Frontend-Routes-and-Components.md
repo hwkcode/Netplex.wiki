@@ -21,8 +21,7 @@
 ## If logged in:
 - `/browse` 
     - ProfileIndex 
-        - ProfileIndexItem
-    <br>
+        - ProfileIndexItem <br>
     - NavBar
     - FeatureVideo
     - VideoIndex
