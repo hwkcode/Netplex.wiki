@@ -18,6 +18,7 @@
     - `SignupForm`
 
 ## If logged in:
+----
 - `/browse` 
     - `NavBar`
     - `FeatureVideo`
