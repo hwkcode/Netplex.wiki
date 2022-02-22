@@ -50,7 +50,7 @@
             - `VideoIndexItem`
     - `Footer`
 
-- `/search?q={search_terms}`
+- `/search?q={query_string}`
     - `NavBar`
     - `VideoIndexRow`
         - `VideoIndexItem`
