@@ -42,7 +42,7 @@
 
 - `/browse/genre/83` 
     - `NavBar`
-    - `Genres` dropdown
+    - `Genres` 
     - `FeatureVideo`
     - `TVShowIndex`
     - `Footer`
@@ -53,11 +53,11 @@
     - `TvShowIndex`
         - `TVShowIndexRow`
             - `TVShowIndexItem`
-    - `Footer
+    - `Footer`
 
 - `browse/genre/34399`
     - `NavBar`
-    - `Genres` dropdown
+    - `Genres` 
     - `FeatureVideo`
     - `MovieIndex`
     - `Footer`
