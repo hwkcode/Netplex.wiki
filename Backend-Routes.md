@@ -21,7 +21,7 @@
 * `DELETE /api/profiles/:profile_id` - delete profile 
 
 ### `videos`
-* `GET /api/videos` - show all videos
+* `GET /api/videos` - show relevant videos
 * `GET /api/videos/:video_id` - show selected video 
 
 ### `my_lists`
@@ -30,4 +30,5 @@
 * `DELETE /api/my_lists/:user_id` - delete video from user's My List
 
 ### `genres`
+* `GET /api/genres/ - show array of genres
 * `GET /api/genres/:id` - show videos for specified genre
