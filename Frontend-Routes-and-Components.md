@@ -26,7 +26,7 @@
             - `VideoIndexItem`
     - `Footer`<br>
 
-Note: `/profile` and `/profiles` redirect to `/browse` with Select/Manage Profiles modal
+</em>Note: `/profile` and `/profiles` redirect to `/browse` with Select/Manage Profiles modal</em>
 
 - `/browse/my-list`
     - `NavBar`
