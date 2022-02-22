@@ -30,13 +30,13 @@
         - `/profile` 
         - `/profiles`
         - `/home` 
-----
+##
 - `/browse/my-list`
     - `NavBar`
     - `VideoIndexRow`
         - `VideoIndexItem`
     - `Footer`
-----
+##
 - `/profiles/manage`
     - `ProfileForm`
 
