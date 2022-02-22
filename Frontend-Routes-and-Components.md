@@ -26,10 +26,10 @@
             - `VideoIndexItem`
     - `Footer`<br>
 
-- Note: The following redirect to `/browse` with Select/Manage Profiles modal
-    - `/profile` 
-    - `/profiles`
-    - `/home` 
+    - Note: The following redirect to `/browse` with Select/Manage Profiles modal
+        - `/profile` 
+        - `/profiles`
+        - `/home` 
 
 - `/browse/my-list`
     - `NavBar`
