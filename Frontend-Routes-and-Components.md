@@ -10,11 +10,13 @@
 ## If not logged in:
 
 - `/` 
-    - `SplashContent`
-        - `LoginHeader`
-        - `JoinPrompt`
+    - `Splash`
+
 - `/login`
-    - `Session Form`
+    - `LoginForm`
+
+- `/signup`
+    - `SignupForm`
 
 ----
 
