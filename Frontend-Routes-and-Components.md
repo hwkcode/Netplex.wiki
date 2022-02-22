@@ -23,7 +23,7 @@
     - ProfileIndex 
         - ProfileIndexItem<br>
 <br>
-    - NavBar
+    - NavBar<br>
     - FeatureVideo
     - VideoIndex
         - VideoIndexRow
