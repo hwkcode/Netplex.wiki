@@ -93,8 +93,4 @@
     - `videoPlayer`
 
 ## Modals:
-- signup
-- settings
-- post
-- reply
-- profileDetails
+- Select/Manage Profiles
