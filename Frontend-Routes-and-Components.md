@@ -14,7 +14,7 @@
         - `LoginHeader`
         - `JoinPrompt`
 - `/login`
-    - `LoginForm`
+    - `Session Form`
 
 ----
 
