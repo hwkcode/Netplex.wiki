@@ -19,8 +19,6 @@
 
 ## If logged in:
 - `/browse` 
-    - `ProfileIndex`
-        - `ProfileIndexItem`
     - `NavBar`
     - `FeatureVideo`
     - `VideoIndex`
