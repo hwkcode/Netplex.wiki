@@ -30,5 +30,5 @@
 * `DELETE /api/my_lists/:user_id` - delete video from user's My List
 
 ### `genres`
-* `GET /api/genres/ - show array of genres
+* `GET /api/genres/` - show array of genres
 * `GET /api/genres/:id` - show videos for specified genre
