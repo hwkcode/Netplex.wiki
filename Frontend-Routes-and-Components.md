@@ -90,5 +90,8 @@
 - `/watch/:MovieId`
     - `videoPlayer`
 
+- `/NotFound`
+    - `ErrorPage`
+
 ## Modals:
 - Select/Manage Profiles
