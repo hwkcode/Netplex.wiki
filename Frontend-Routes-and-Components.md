@@ -17,8 +17,7 @@
 - `/signup`
     - `SignupForm`
 
-## If logged in:
-----
+## If logged in: ----
 - `/browse` 
     - `NavBar`
     - `FeatureVideo`
