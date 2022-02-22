@@ -8,7 +8,6 @@
         - `Footer`
 
 ## If not logged in:
-
 - `/` 
     - `Splash`
 
@@ -30,6 +29,10 @@
     - `Footer`
  
 - `/browse/my-list`
+    - `NavBar`
+    - `VideoIndexRow`
+        - `VideoIndexItem`
+    - `Footer`
 
 - `/profiles/manage`
     - `ProfileForm`
@@ -39,6 +42,19 @@
     - `PlanDetails`
     - `Settings`
     - `ProfileAndParentalControls`
+
+- `/latest`
+    - `NavBar`
+    - `VideoIndex`
+        - `VideoIndexRow`
+            - `VideoIndexItem`
+    - `Footer`
+
+- `/search?q={search_terms}`
+    - `NavBar`
+    - `VideoIndexRow`
+        - `VideoIndexItem`
+    - `Footer`
 
 - `/browse/genre/83` 
     - `NavBar`
