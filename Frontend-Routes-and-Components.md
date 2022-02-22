@@ -20,10 +20,10 @@
 
 ## If logged in:
 - `/browse` 
-    1. - ProfileIndex 
+    a. - ProfileIndex 
         - ProfileIndexItem
             
-    2. 
+    b. 
 
 - `/browse/my-list`
 
