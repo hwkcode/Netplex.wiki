@@ -18,10 +18,6 @@
 - `/signup`
     - `SignupForm`
 
-----
-
-Note: We cannot have a shared session form for signup/sign in as they are quite different from each other for Quacker.
-
 ## Either: 
 - `/explore`
     - `SearchBar`
