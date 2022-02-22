@@ -20,9 +20,14 @@
 
 ## If logged in:
 - `/browse` 
+    - ProfileIndex 
+        - ProfileIndexItem
     - NavBar
 
 - `/browse/my-list`
+
+- `/profiles/manage`
+    - ProfileForm
 
 - `/YourAccount`
 
