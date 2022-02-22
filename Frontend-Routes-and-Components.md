@@ -23,8 +23,12 @@
     - ProfileIndex 
         - ProfileIndexItem
     - NavBar
+    - FeatureVideo
+    - VideoIndex
+        - VideoIndexRow
+            - VideoIndexItem
+    - Footer
  
-
 - `/browse/my-list`
 
 - `/profiles/manage`
