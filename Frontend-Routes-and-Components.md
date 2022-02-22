@@ -22,7 +22,7 @@
 - `/browse` 
     - `ProfileIndex`
         - `ProfileIndexItem`
-    - `NavBar
+    - `NavBar`
     - `FeatureVideo`
     - `VideoIndex`
         - `VideoIndexRow`
@@ -68,7 +68,7 @@
     - `MovieIndex`
         - `MovieIndexRow`
             - `MovieIndexItem`
-    - `Footer
+    - `Footer`
 
 - `/watch/:TvShowId`
     - `VideoControls`
