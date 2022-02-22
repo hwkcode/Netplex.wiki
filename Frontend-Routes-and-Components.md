@@ -21,7 +21,7 @@
 ## If logged in:
 - `/browse` 
     1. - ProfileIndex 
-        - ProfileIndexItem
+           - ProfileIndexItem
             
     2. 
 
