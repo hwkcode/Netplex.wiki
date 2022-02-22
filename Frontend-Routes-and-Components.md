@@ -22,7 +22,7 @@
 - `/browse` 
     - ProfileIndex 
         - ProfileIndexItem
-    - NavBar
+            - NavBar
 
 - `/browse/my-list`
 
