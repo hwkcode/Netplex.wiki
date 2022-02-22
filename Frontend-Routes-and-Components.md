@@ -22,7 +22,6 @@
 - `/browse` 
     - ProfileIndex 
         - ProfileIndexItem
-
     - NavBar
     - FeatureVideo
     - VideoIndex
