@@ -1,6 +1,6 @@
 Welcome to the Netplex wiki!
 
-[Netplex] (WIP)
+[Netplex]
 
 # Netplex Design Documents
 - [MVP List](https://github.com/hwkcode/Netplex/wiki/MVP-List)
