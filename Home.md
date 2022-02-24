@@ -1,8 +1,8 @@
-Welcome to the Netplex wiki!
+# Welcome to the Netplex wiki!
 
 [Netplex](#)
 
-# Netplex Design Documents
+# Design Documents
 - [MVP List](https://github.com/hwkcode/Netplex/wiki/MVP-List)
 - [Database Schema](https://github.com/hwkcode/Netplex/wiki/Database-Schema)
 - [Sample State](https://github.com/hwkcode/Netplex/wiki/Sample-State)
