@@ -136,25 +136,32 @@
 
 - `tv_and_movie_id` references `tv_and_movies`
 - `user_id` references `users`
+- [`tv_and_movie_id`, `user_id`], unique: true
 
 ## Joins Tables
 
 ## `tv_and_movies_keywords`
 
-| **column name**      | **data type** | **details**                    |
-|----------------------|---------------|--------------------------------|
-| `keyword_id`         | integer       | not null, indexed, foreign key |
-| `tv_and_movie_id`    | integer       | not null, indexed, foreign key |
+| **column name**      | **data type** | **details**                            |
+|----------------------|---------------|----------------------------------------|
+| `id`                 | integer       | not null, primary key                  |
+| `keyword_id`         | integer       | not null, indexed, unique, foreign key |
+| `tv_and_movie_id`    | integer       | not null, indexed, unique, foreign key |
+| `created_at`         | datetime      | not null                               |
+| `updated_at`         | datetime      | not null                               |
 
 - `tv_and_movie_id` references `tv_and_movies`
 - `keyword_id` references `tv_and_movies`
 
 ## `tv_and_movies_cast_and_crew`
 
-| **column name**      | **data type** | **details**                    |
-|----------------------|---------------|--------------------------------|
-| `cast_and_crew_id`   | integer       | not null, indexed, foreign key |
-| `tv_and_movie_id`   | integer       | not null, indexed, foreign key |
+| **column name**      | **data type** | **details**                            |
+|----------------------|---------------|----------------------------------------|
+| `id`                 | integer       | not null, primary key                  |
+| `cast_and_crew_id`   | integer       | not null, indexed, unique, foreign key |
+| `tv_and_movie_id`    | integer       | not null, indexed, unique, foreign key |
+| `created_at`         | datetime      | not null                               |
+| `updated_at`         | datetime      | not null                               |
 
 - `tv_and_movie_id` references `tv_and_movies`
 - `cast_and_crew_id` references `cast_and_crew`
