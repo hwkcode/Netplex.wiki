@@ -41,23 +41,19 @@
 | `type`               | string        | not null, indexed              |
 | `runtime`            | integer       |                                |
 | `season`             | integer       |                                |
-| `genre_id`           | integer       | not null, indexed, foreign key |
-| `maturity_rating_id` | integer       | not null, indexed, foreign key |
-| `language_id`        | integer       | not null, unique               |
+| `genre_id`           | integer       | not null, foreign key          |
+| `maturity_rating_id` | integer       | not null, foreign key          |
+| `language_id`        | integer       | not null, foreign key          |
 | `created_at`         | datetime      | not null                       |
 | `updated_at`         | datetime      | not null                       |
 
-- `movies` has_many `actors`, `genres`, `keywords`, `writers`, `directors`  <br>
-- `movies` belong_to `maturity_rating`
-- `type` = ['tv_show', 'movie']
+- `genre_id` references `genres`<br>
+- `maturity_rating_id` references `maturity_ratings`<br>
+- `language_id` references `languages`<br>
 
-:link:  `actor_id` references `actors`<br>
-:link:  `genre_id` references `genres`<br>
-:link:  `maturity_rating_id` references `maturity_ratings`<br>
-:link:  `keyword_id` references `keywords`<br>
-:link:  `creator_id` references `creators`<br>
-- `tv_shows` has_many `episodes`, `actors`, `genres`, `creators`, `keywords`  <br>
-- `tv_shows` belong_to `maturity_rating`
+- `tv_shows` belong_to `genres`, `maturity_rating`, `languages`
+
+- `type`: ['tv_show', 'movie']
 
 ## `episodes`
 
@@ -67,13 +63,13 @@
 | `title`               | string        | not null, indexed     |
 | `description`         | text          | not null              |
 | `runtime`             | integer       | not null              |
-| `tv_and_movies_id`    | integer       | not null, foreign key |
+| `tv_and_movie_id`     | integer       | not null, foreign key |
 | `season`              | integer       | not null              |
 | `created_at`          | datetime      | not null              |
 | `updated_at`          | datetime      | not null              |
 
-- `tv_show_id` references `tv_shows`
-- `episodes` belong_to `tv_shows` <br>
+- `tv_and_movie_id` references `tv_and_movies`
+- `episodes` belong_to `tv_and_movies` <br>
 - `title` has default values (ex: Episode 1)
 
 ## `genres`
@@ -85,8 +81,6 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-- `genre` has_many `movies`, `tv_shows`
-
 ## `cast_and_crew`
 
 | **column name**    | **data type** | **details**           |
@@ -94,9 +88,10 @@
 | `id`               | integer       | not null, primary key |
 | `name`             | string        | not null, indexed     |
 | `role`             | string        | not null, indexed     |
-| `tv_and_movies_id` | integer       | indexed, foreign key  |
 | `created_at`       | datetime      | not null              |
 | `updated_at`       | datetime      | not null              |
+
+- `role`: ['actor', 'director', 'creator', 'writer']
 
 ## `maturity_ratings`
 
@@ -127,17 +122,15 @@
 
 ## `my_lists`
 
-| **column name** | **data type** | **details**                    |
-|-----------------|---------------|--------------------------------|
-| `id`            | integer       | not null, primary key          |
-| `movie_id`      | integer       | foreign key                    |
-| `tv_show_id`    | integer       | foreign key                    |
-| `user_id`       | integer       | not null, indexed, foreign key |
-| `created_at`    | datetime      | not null                       |
-| `updated_at`    | datetime      | not null                       |
+| **column name**    | **data type** | **details**                    |
+|--------------------|---------------|--------------------------------|
+| `id`               | integer       | not null, primary key          |
+| `tv_and_movies_id` | integer       | not null, indexed, foreign key |
+| `user_id`          | integer       | not null, indexed, foreign key |
+| `created_at`       | datetime      | not null                       |
+| `updated_at`       | datetime      | not null                       |
 
-- `movie_id` references `movies`
-- `tv_show_id` references `tv_shows`
+- `tv_and_movie_id` references `tv_and_movies`
 - `user_id` references `users`
 
 ## Joins Tables
@@ -147,15 +140,19 @@
 | **column name**      | **data type** | **details**                    |
 |----------------------|---------------|--------------------------------|
 | `keyword_id`         | integer       | not null, indexed, foreign key |
-| `tv_and_movies_id`   | integer       | not null, indexed, foreign key |
+| `tv_and_movie_id`    | integer       | not null, indexed, foreign key |
+
+- `tv_and_movie_id` references `tv_and_movies`
+- `keyword_id` references `tv_and_movies`
 
 ## `tv_and_movies_cast_and_crew`
 
 | **column name**      | **data type** | **details**                    |
 |----------------------|---------------|--------------------------------|
 | `cast_and_crew_id`   | integer       | not null, indexed, foreign key |
-| `tv_and_movies_id`   | integer       | not null, indexed, foreign key |
+| `tv_and_movie_id`   | integer       | not null, indexed, foreign key |
 
-
+- `tv_and_movie_id` references `tv_and_movies`
+- `cast_and_crew_id` references `cast_and_crew`
 
 
