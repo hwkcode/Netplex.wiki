@@ -48,6 +48,12 @@
 | `created_at`         | datetime      | not null                       |
 | `updated_at`         | datetime      | not null                       |
 
+- `actor_id` references `actors`
+- `genre_id` references `genres`
+- `maturity_rating_id` references `maturity_ratings`
+- `keyword_id` references `keywords`
+- `writer_id` references `writers`
+- `director_id` references `directors`
 - `movies` has_many `actors`, `genres`, `keywords`, `writers`, `directors`  <br>
 - `movies` belong_to `maturity_rating`
 
@@ -68,6 +74,11 @@
 | `created_at`         | datetime      | not null                       |
 | `updated_at`         | datetime      | not null                       |
 
+- `actor_id` references `actors`
+- `genre_id` references `genres`
+- `maturity_rating_id` references `maturity_ratings`
+- :key: `keyword_id` references `keywords`
+- `creator_id` references `creators`
 - `tv_shows` has_many `episodes`, `actors`, `genres`, `creators`, `keywords`  <br>
 - `tv_shows` belong_to `maturity_rating`
 
@@ -84,6 +95,7 @@
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
+- `tv_show_id` references `tv_shows`
 - `episodes` belong_to `tv_shows` <br>
 - `title` has default values (ex: Episode 1)
 
@@ -98,39 +110,13 @@
 
 - `genre` has_many `movies`, `tv_shows`
 
-## `actors`
+## `cast_and_crew`
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
 | `name`          | string        | not null, indexed     |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
-
-## `creators`
-
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `name`          | string        | not null, indexed     |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
-
-## `directors`
-
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `name`          | string        | not null, indexed     |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
-
-## `writers`
-
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `name`          | string        | not null, indexed     |
+| `role`          | string        | not null, indexed     |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
@@ -171,3 +157,7 @@
 | `user_id`       | integer       | not null, indexed, foreign key |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+
+- `movie_id` references `movies`
+- `tv_show_id` references `tv_shows`
+- `user_id` references `users`
