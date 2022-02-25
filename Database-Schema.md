@@ -50,9 +50,7 @@
 - `genre_id` references `genres`<br>
 - `maturity_rating_id` references `maturity_ratings`<br>
 - `language_id` references `languages`<br>
-
-- `tv_shows` belong_to `genres`, `maturity_rating`, `languages`
-
+- `tv_shows` belong_to `genres`, `maturity_rating`, `languages` <br>
 - `type`: ['tv_show', 'movie']
 
 ## `episodes`
