@@ -142,14 +142,14 @@
 
 ## Joins Tables
 
-`tv_and_movies_keywords`
+## `tv_and_movies_keywords`
 
 | **column name**      | **data type** | **details**                    |
 |----------------------|---------------|--------------------------------|
 | `keyword_id`         | integer       | not null, indexed, foreign key |
 | `tv_and_movies_id`   | integer       | not null, indexed, foreign key |
 
-`tv_and_movies_cast_and_crew`
+## `tv_and_movies_cast_and_crew`
 
 | **column name**      | **data type** | **details**                    |
 |----------------------|---------------|--------------------------------|
