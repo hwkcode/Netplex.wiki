@@ -81,6 +81,8 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
+- `genre` has_many `tv_and_movies`
+
 ## `cast_and_crew`
 
 | **column name**    | **data type** | **details**           |
@@ -102,6 +104,8 @@
 | `created_at`      | datetime      | not null              |
 | `updated_at`      | datetime      | not null              |
 
+- `maturity ratings` has_many `tv_and_movies`
+
 ## `languages`
 
 | **column name** | **data type** | **details**           |
@@ -110,6 +114,8 @@
 | `language`      | string        | not null, indexed     |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
+
+- `languages` has_many `tv_and_movies`
 
 ## `keywords`
 
