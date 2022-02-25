@@ -74,11 +74,11 @@
 | `created_at`         | datetime      | not null                       |
 | `updated_at`         | datetime      | not null                       |
 
-- `actor_id` references `actors`
-- `genre_id` references `genres`
-- `maturity_rating_id` references `maturity_ratings`
-- :key: `keyword_id` references `keywords`
-- `creator_id` references `creators`
+:link: `actor_id` references `actors`
+:link: `genre_id` references `genres`
+:link: `maturity_rating_id` references `maturity_ratings`
+:link: `keyword_id` references `keywords`
+:link: `creator_id` references `creators`
 - `tv_shows` has_many `episodes`, `actors`, `genres`, `creators`, `keywords`  <br>
 - `tv_shows` belong_to `maturity_rating`
 
