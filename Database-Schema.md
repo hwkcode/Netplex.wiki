@@ -42,13 +42,11 @@
 | `runtime`            | integer       |                                |
 | `season`             | integer       |                                |
 | `maturity_rating_id` | integer       | not null, foreign key          |
-| `language_id`        | integer       | not null, foreign key          |
 | `created_at`         | datetime      | not null                       |
 | `updated_at`         | datetime      | not null                       |
 
 - `genre_id` references `genres`<br>
 - `maturity_rating_id` references `maturity_ratings`<br>
-- `language_id` references `languages`<br>
 - `tv_shows` belong_to `genres`, `maturity_rating`, `languages` <br>
 - `type`: ['tv_show', 'movie']
 
@@ -102,17 +100,6 @@
 | `updated_at`      | datetime      | not null              |
 
 - `maturity ratings` has_many `tv_and_movies`
-
-## `languages`
-
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `language`      | string        | not null, indexed     |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
-
-- `languages` has_many `tv_and_movies`
 
 ## `keywords`
 
