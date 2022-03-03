@@ -41,7 +41,6 @@
 | `type`               | string        | not null, indexed              |
 | `runtime`            | integer       |                                |
 | `season`             | integer       |                                |
-| `genre_id`           | integer       | not null, foreign key          |
 | `maturity_rating_id` | integer       | not null, foreign key          |
 | `language_id`        | integer       | not null, foreign key          |
 | `created_at`         | datetime      | not null                       |
@@ -140,7 +139,7 @@
 
 ## Joins Tables
 
-## `tv_and_movies_keywords`
+## `videos_keywords`
 
 | **column name**      | **data type** | **details**                            |
 |----------------------|---------------|----------------------------------------|
@@ -153,7 +152,7 @@
 - `tv_and_movie_id` references `tv_and_movies`
 - `keyword_id` references `tv_and_movies`
 
-## `tv_and_movies_cast_and_crew`
+## `videos_company`
 
 | **column name**      | **data type** | **details**                            |
 |----------------------|---------------|----------------------------------------|
@@ -165,5 +164,18 @@
 
 - `tv_and_movie_id` references `tv_and_movies`
 - `cast_and_crew_id` references `cast_and_crew`
+
+## `videos_genres`
+
+| **column name**      | **data type** | **details**                            |
+|----------------------|---------------|----------------------------------------|
+| `id`                 | integer       | not null, primary key                  |
+| `genre_id`           | integer       | not null, indexed, unique, foreign key |
+| `tv_and_movie_id`    | integer       | not null, indexed, unique, foreign key |
+| `created_at`         | datetime      | not null                               |
+| `updated_at`         | datetime      | not null                               |
+
+- `tv_and_movie_id` references `tv_and_movies`
+- `genre_id` references `genres`
 
 
